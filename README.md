@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sanju Mounesh
 
-<!--
-**Sanju-Mounesh/Sanju-Mounesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Artificial Intelligence and Applications student at the University of Strathclyde, with a background in mechatronics engineering and industry experience in quality and project engineering.
 
-Here are some ideas to get you started:
+I'm focused on machine learning, deep learning and generative AI, and on building intelligent systems that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Predicting Online Shoppers' Purchasing Intention](https://github.com/Sanju-Mounesh/online-shoppers-purchasing-intention) — EDA and machine learning on 12,330 shopping sessions; Logistic Regression at 84.4% accuracy and K-Means segmentation (silhouette 0.68).
+- [Bee-Bot Autonomous Navigation System](https://github.com/Sanju-Mounesh/bee-bot-autonomous-systems) — autonomous grid navigation comparing A* and DFS search; A* found paths around 75% shorter than DFS.
+
+## Skills
+Python · PyTorch · Scikit-learn · Pandas · NumPy · Matplotlib · Machine Learning · Data Analysis · Robotics · Automation
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/sanju-mounesh/
